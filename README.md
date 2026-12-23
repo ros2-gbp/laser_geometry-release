@@ -1,3 +1,26 @@
+## laser_geometry (rolling) - 3.1.0-1
+
+The packages in the `laser_geometry` repository were released into the `rolling` distro by running `/usr/bin/bloom-release -r rolling -t rolling -y --no-web laser_geometry` on `Wed, 23 Dec 2026 19:04:11 -0000`
+
+The `laser_geometry` package was released.
+
+Version of package(s) in repository `laser_geometry`:
+
+- upstream repository: https://github.com/ros-perception/laser_geometry.git
+- release repository: https://github.com/ros2-gbp/laser_geometry-release.git
+- rosdistro version: `3.0.3-1`
+- old version: `3.0.3-1`
+- new version: `3.1.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## laser_geometry (rolling) - 3.0.3-1
 
 The packages in the `laser_geometry` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling laser_geometry --override-release-repository-push-url https://github.com/ros2-gbp/laser_geometry-release.git -y --no-web` on `Fri, 11 Dec 2026 16:33:25 -0000`
